@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Certificate Verification</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f6f8;
+            text-align: center;
+            padding: 50px;
+        }
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            width: 420px;
+            margin: auto;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+        .valid {
+            color: green;
+            font-size: 48px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="valid">✅</div>
+        <h2>Certificate Verified</h2>
+        <p><b>Booking Ref:</b> {{ certificate.booking_ref }}</p>
+        <p><b>Passenger:</b> {{ certificate.passenger_name }}</p>
+        <p><b>CO₂ Offset:</b> {{ certificate.co2_tonnes }} tonnes</p>
+        <p><b>Project:</b> {{ certificate.project_name }}</p>
+        <hr>
+        <p><small>VC Proof Type: {{ proof.type }}</small></p>
+        <p><small>Issued: {{ proof.created }}</small></p>
+    </div>
+</body>
+</html>
